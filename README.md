@@ -27,13 +27,16 @@ Power BI · DAX · Data Modeling · Data Storytelling
 ## Dashboard Preview
 
 ### 1. Finance and Occupancy
-![Finance and Occupancy](Images/01-finance-occupancy.png)
+<img width="1895" height="954" alt="01-finance-occupancy png" src="https://github.com/user-attachments/assets/c9d64426-0656-4b87-9fa7-423a34683e0d" />
+
 
 ### 2. Attendance and Retention
-![Attendance and Retention](Images/02-attendance-retention.png)
+<img width="1895" height="946" alt="02-attendance-retention png" src="https://github.com/user-attachments/assets/f0748c38-cfeb-4169-beac-40c183a9278a" />
+
 
 ### 3. Marketing and Recommendations
-![Marketing and Recommendations](Images/03-marketing-recommendations.png)
+<img width="1913" height="947" alt="03-marketing-recommendations png" src="https://github.com/user-attachments/assets/94f839c2-7c2a-46a7-a51f-9d06ce460222" />
+
 
 ## Key Metrics
 | Metric | Value |
