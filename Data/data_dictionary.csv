@@ -1,0 +1,16 @@
+﻿table,column,description
+children,child_id,Unique child key (PK)
+children,class_id,FK to classes
+children,parent_id,FK to parents
+children,status,Active / Left
+children,has_sibling_discount,True if family has 2+ children (10% discount)
+children,uses_transport,True if child uses nursery bus (+400 EGP/month)
+parents,how_heard_about_us,Marketing acquisition channel
+classes,teacher_id,FK to staff
+staff,role,"Teacher, Assistant, Nanny, Admin, Cook, Cleaner, Driver, Manager"
+attendance,attendance_status,Present / Late / Absent (Sun-Thu school days)
+payments,payment_status,Paid / Paid Late / Partial / Unpaid
+payments,net_due_egp,base fee - discount
+incidents,incident_type,Health/behavior incident logged by staff
+expenses,category,Monthly operating expense category
+ALL,note,Synthetic data generated for practice - not real people

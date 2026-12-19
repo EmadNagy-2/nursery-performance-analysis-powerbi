@@ -1,0 +1,192 @@
+﻿incident_id,child_id,date,incident_type,action_taken
+I001,K131,2025-12-08,Minor fall/bruise,Parent called
+I002,K018,2025-10-23,Minor fall/bruise,Sent home
+I003,K077,2026-04-28,Minor fall/bruise,Handled at nursery
+I004,K037,2026-04-05,Minor fall/bruise,Handled at nursery
+I005,K047,2026-02-15,Fever,Parent called
+I006,K037,2026-06-14,Fever,Doctor visit
+I007,K011,2026-03-04,Allergy reaction,Parent called
+I008,K090,2026-04-01,Fever,Handled at nursery
+I009,K015,2026-04-01,Fever,Doctor visit
+I010,K099,2026-06-08,Conflict with another child,Sent home
+I011,K051,2026-01-13,Minor fall/bruise,Handled at nursery
+I012,K089,2026-05-28,Fever,Handled at nursery
+I013,K045,2026-06-25,Minor fall/bruise,Handled at nursery
+I014,K002,2026-04-13,Minor fall/bruise,Doctor visit
+I015,K012,2026-06-04,Fever,Handled at nursery
+I016,K095,2026-05-20,Fever,Parent called
+I017,K035,2025-10-09,Stomach ache,Handled at nursery
+I018,K096,2026-06-07,Allergy reaction,Parent called
+I019,K065,2026-03-18,Cold/cough,Parent called
+I020,K133,2026-04-26,Allergy reaction,Handled at nursery
+I021,K038,2026-01-18,Fever,Handled at nursery
+I022,K092,2025-10-21,Fever,Handled at nursery
+I023,K027,2025-11-02,Fever,Handled at nursery
+I024,K092,2026-02-08,Stomach ache,Handled at nursery
+I025,K085,2025-12-18,Fever,Doctor visit
+I026,K076,2026-03-08,Minor fall/bruise,Handled at nursery
+I027,K104,2026-05-10,Allergy reaction,Handled at nursery
+I028,K013,2025-09-15,Fever,Handled at nursery
+I029,K100,2025-12-28,Cold/cough,Handled at nursery
+I030,K005,2026-03-10,Fever,Doctor visit
+I031,K007,2026-01-04,Fever,Handled at nursery
+I032,K003,2026-06-17,Fever,Sent home
+I033,K055,2026-06-04,Minor fall/bruise,Handled at nursery
+I034,K097,2026-05-03,Stomach ache,Handled at nursery
+I035,K008,2026-06-23,Fever,Handled at nursery
+I036,K063,2025-10-08,Minor fall/bruise,Doctor visit
+I037,K131,2025-11-11,Minor fall/bruise,Sent home
+I038,K026,2026-05-07,Cold/cough,Parent called
+I039,K113,2026-06-16,Fever,Sent home
+I040,K021,2026-03-02,Stomach ache,Handled at nursery
+I041,K052,2026-05-14,Cold/cough,Parent called
+I042,K066,2025-10-26,Allergy reaction,Handled at nursery
+I043,K089,2026-06-29,Conflict with another child,Sent home
+I044,K121,2025-12-10,Fever,Handled at nursery
+I045,K096,2026-05-06,Conflict with another child,Handled at nursery
+I046,K059,2026-06-01,Conflict with another child,Handled at nursery
+I047,K024,2025-09-30,Conflict with another child,Handled at nursery
+I048,K117,2025-09-29,Minor fall/bruise,Handled at nursery
+I049,K104,2026-02-16,Cold/cough,Parent called
+I050,K049,2026-02-19,Allergy reaction,Handled at nursery
+I051,K112,2025-11-25,Minor fall/bruise,Parent called
+I052,K125,2026-03-17,Stomach ache,Handled at nursery
+I053,K042,2026-03-12,Conflict with another child,Sent home
+I054,K040,2025-12-04,Conflict with another child,Sent home
+I055,K047,2026-06-21,Stomach ache,Handled at nursery
+I056,K053,2025-11-30,Fever,Handled at nursery
+I057,K113,2026-04-13,Minor fall/bruise,Sent home
+I058,K110,2026-03-24,Conflict with another child,Handled at nursery
+I059,K034,2026-06-16,Allergy reaction,Handled at nursery
+I060,K119,2026-03-18,Conflict with another child,Handled at nursery
+I061,K021,2025-11-30,Stomach ache,Doctor visit
+I062,K087,2025-11-12,Stomach ache,Handled at nursery
+I063,K019,2026-03-01,Fever,Handled at nursery
+I064,K061,2026-05-21,Conflict with another child,Handled at nursery
+I065,K137,2025-12-08,Fever,Handled at nursery
+I066,K036,2026-06-09,Stomach ache,Sent home
+I067,K109,2025-10-07,Cold/cough,Handled at nursery
+I068,K012,2026-03-31,Fever,Sent home
+I069,K004,2026-04-13,Stomach ache,Handled at nursery
+I070,K083,2025-11-10,Fever,Handled at nursery
+I071,K102,2026-06-11,Fever,Handled at nursery
+I072,K059,2026-04-22,Conflict with another child,Handled at nursery
+I073,K052,2026-05-26,Conflict with another child,Parent called
+I074,K087,2026-01-20,Conflict with another child,Handled at nursery
+I075,K011,2026-05-10,Conflict with another child,Parent called
+I076,K068,2025-12-31,Cold/cough,Handled at nursery
+I077,K016,2025-12-17,Fever,Parent called
+I078,K134,2026-03-15,Fever,Parent called
+I079,K042,2025-10-30,Minor fall/bruise,Handled at nursery
+I080,K091,2025-10-07,Fever,Sent home
+I081,K053,2025-10-14,Fever,Sent home
+I082,K034,2025-10-30,Minor fall/bruise,Sent home
+I083,K098,2026-05-25,Minor fall/bruise,Sent home
+I084,K114,2025-10-30,Fever,Parent called
+I085,K024,2026-01-08,Fever,Parent called
+I086,K114,2026-05-17,Cold/cough,Sent home
+I087,K079,2026-06-16,Stomach ache,Handled at nursery
+I088,K001,2025-11-27,Minor fall/bruise,Sent home
+I089,K040,2025-09-16,Conflict with another child,Sent home
+I090,K042,2026-03-05,Stomach ache,Parent called
+I091,K078,2025-10-05,Cold/cough,Doctor visit
+I092,K070,2026-03-12,Stomach ache,Handled at nursery
+I093,K025,2026-05-06,Stomach ache,Handled at nursery
+I094,K138,2026-02-19,Stomach ache,Handled at nursery
+I095,K038,2026-06-11,Minor fall/bruise,Doctor visit
+I096,K036,2025-11-30,Stomach ache,Sent home
+I097,K032,2025-10-15,Conflict with another child,Sent home
+I098,K034,2026-04-27,Cold/cough,Parent called
+I099,K127,2026-04-02,Cold/cough,Parent called
+I100,K067,2025-10-14,Minor fall/bruise,Parent called
+I101,K093,2026-06-16,Minor fall/bruise,Handled at nursery
+I102,K058,2026-05-11,Minor fall/bruise,Parent called
+I103,K120,2026-01-08,Minor fall/bruise,Handled at nursery
+I104,K008,2026-02-17,Minor fall/bruise,Handled at nursery
+I105,K044,2026-06-02,Fever,Handled at nursery
+I106,K093,2026-03-12,Cold/cough,Handled at nursery
+I107,K003,2026-05-14,Minor fall/bruise,Handled at nursery
+I108,K136,2026-06-09,Allergy reaction,Sent home
+I109,K025,2026-05-28,Minor fall/bruise,Parent called
+I110,K114,2025-12-04,Conflict with another child,Sent home
+I111,K073,2026-01-01,Fever,Handled at nursery
+I112,K099,2026-01-19,Fever,Sent home
+I113,K051,2025-12-18,Stomach ache,Handled at nursery
+I114,K063,2025-11-26,Stomach ache,Handled at nursery
+I115,K018,2025-12-16,Minor fall/bruise,Handled at nursery
+I116,K012,2026-04-13,Fever,Handled at nursery
+I117,K062,2026-01-13,Conflict with another child,Handled at nursery
+I118,K002,2026-05-21,Fever,Handled at nursery
+I119,K125,2026-05-07,Cold/cough,Sent home
+I120,K127,2026-05-19,Cold/cough,Handled at nursery
+I121,K017,2025-10-20,Fever,Handled at nursery
+I122,K127,2026-01-21,Conflict with another child,Handled at nursery
+I123,K138,2026-04-15,Stomach ache,Parent called
+I124,K080,2025-12-07,Fever,Parent called
+I125,K016,2025-11-06,Stomach ache,Handled at nursery
+I126,K118,2026-06-11,Fever,Parent called
+I127,K039,2026-01-04,Conflict with another child,Sent home
+I128,K111,2026-03-02,Minor fall/bruise,Sent home
+I129,K076,2025-09-29,Conflict with another child,Sent home
+I130,K073,2026-06-01,Minor fall/bruise,Parent called
+I131,K034,2026-06-07,Minor fall/bruise,Parent called
+I132,K021,2026-02-11,Allergy reaction,Handled at nursery
+I133,K017,2025-10-05,Stomach ache,Handled at nursery
+I134,K008,2025-09-15,Stomach ache,Doctor visit
+I135,K010,2026-03-22,Minor fall/bruise,Handled at nursery
+I136,K115,2025-12-29,Stomach ache,Handled at nursery
+I137,K092,2026-02-08,Stomach ache,Parent called
+I138,K032,2026-04-29,Fever,Handled at nursery
+I139,K136,2025-10-16,Fever,Handled at nursery
+I140,K085,2025-11-20,Fever,Handled at nursery
+I141,K071,2025-12-02,Fever,Doctor visit
+I142,K136,2026-03-03,Allergy reaction,Handled at nursery
+I143,K057,2026-04-26,Fever,Handled at nursery
+I144,K009,2026-03-18,Stomach ache,Sent home
+I145,K045,2025-12-30,Fever,Handled at nursery
+I146,K033,2025-10-15,Fever,Handled at nursery
+I147,K117,2025-10-27,Fever,Parent called
+I148,K123,2026-06-28,Stomach ache,Handled at nursery
+I149,K100,2026-01-18,Minor fall/bruise,Doctor visit
+I150,K127,2025-11-11,Fever,Sent home
+I151,K080,2026-06-21,Allergy reaction,Sent home
+I152,K136,2026-04-15,Conflict with another child,Sent home
+I153,K064,2026-01-20,Minor fall/bruise,Handled at nursery
+I154,K109,2026-04-30,Fever,Handled at nursery
+I155,K136,2026-01-20,Cold/cough,Sent home
+I156,K065,2026-06-17,Minor fall/bruise,Handled at nursery
+I157,K062,2025-11-06,Cold/cough,Parent called
+I158,K016,2026-04-26,Stomach ache,Doctor visit
+I159,K122,2026-04-26,Fever,Parent called
+I160,K062,2026-05-14,Cold/cough,Parent called
+I161,K060,2026-06-11,Minor fall/bruise,Handled at nursery
+I162,K120,2026-04-26,Minor fall/bruise,Handled at nursery
+I163,K073,2026-05-13,Stomach ache,Sent home
+I164,K083,2026-06-16,Fever,Handled at nursery
+I165,K100,2026-01-04,Allergy reaction,Handled at nursery
+I166,K053,2025-11-16,Stomach ache,Parent called
+I167,K072,2026-03-01,Fever,Handled at nursery
+I168,K010,2026-06-30,Fever,Sent home
+I169,K090,2025-12-07,Stomach ache,Handled at nursery
+I170,K105,2026-05-17,Fever,Sent home
+I171,K020,2026-06-09,Fever,Handled at nursery
+I172,K007,2026-05-17,Conflict with another child,Handled at nursery
+I173,K109,2026-05-20,Stomach ache,Sent home
+I174,K046,2025-09-15,Cold/cough,Handled at nursery
+I175,K043,2026-05-07,Cold/cough,Parent called
+I176,K032,2026-03-08,Minor fall/bruise,Parent called
+I177,K081,2025-10-14,Fever,Handled at nursery
+I178,K045,2026-02-09,Stomach ache,Sent home
+I179,K105,2026-04-30,Fever,Handled at nursery
+I180,K005,2025-12-17,Fever,Sent home
+I181,K053,2026-04-16,Allergy reaction,Parent called
+I182,K004,2026-05-14,Fever,Handled at nursery
+I183,K015,2026-03-26,Cold/cough,Handled at nursery
+I184,K092,2026-06-01,Minor fall/bruise,Sent home
+I185,K028,2026-04-02,Minor fall/bruise,Sent home
+I186,K045,2026-06-29,Minor fall/bruise,Sent home
+I187,K074,2026-01-08,Stomach ache,Handled at nursery
+I188,K011,2026-04-28,Conflict with another child,Handled at nursery
+I189,K124,2026-05-19,Fever,Parent called
+I190,K080,2026-04-27,Fever,Handled at nursery
+I191,K052,2026-04-15,Minor fall/bruise,Parent called

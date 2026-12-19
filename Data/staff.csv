@@ -1,0 +1,26 @@
+﻿staff_id,name,gender,role,hire_date,monthly_salary_egp,status
+S01,مريم عبدالله,F,Teacher,2022-01-31,7250,Active
+S02,ملك إبراهيم,F,Teacher,2020-02-24,8500,Active
+S03,ليلى شعبان,F,Teacher,2023-09-25,6500,Active
+S04,سارة السيد,F,Teacher,2021-06-14,7250,Active
+S05,أسماء شعبان,F,Teacher,2019-04-19,8500,Active
+S06,هنا الشريف,F,Teacher,2025-02-10,8000,Active
+S07,ملك جمال,F,Assistant,2022-02-13,4500,Active
+S08,فريدة الشريف,F,Assistant,2023-09-28,5000,Active
+S09,رودينا إبراهيم,F,Assistant,2021-05-31,5000,Active
+S10,مريم السيد,F,Assistant,2023-04-06,4500,Active
+S11,تالين نصر,F,Assistant,2022-11-09,5500,Active
+S12,رودينا عثمان,F,Assistant,2019-06-27,5750,Active
+S13,كنزي سليمان,F,Nanny,2020-05-26,4550,Active
+S14,ليلى سليمان,F,Nanny,2022-04-15,4800,Active
+S15,تالين شعبان,F,Nanny,2021-02-26,3800,Active
+S16,نور رمضان,F,Nanny,2021-07-22,4300,Active
+S17,ليلى نصر,F,Nanny,2021-08-11,3800,Active
+S18,لين علي,F,Admin,2024-02-01,8250,Active
+S19,فريدة مصطفى,F,Admin,2022-12-26,7750,Active
+S20,رودينا الشريف,F,Cook,2019-10-20,4750,Active
+S21,هدى الشريف,F,Cleaner,2021-09-29,3500,Active
+S22,كنزي فتحي,F,Cleaner,2022-01-10,4000,Active
+S23,ياسين نصر,M,Driver,2019-08-18,5250,Active
+S24,ياسين فتحي,M,Driver,2022-01-01,5000,Active
+S25,نادين زكي,F,Manager,2022-07-12,15750,Active
